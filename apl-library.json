@@ -1,0 +1,20 @@
+{
+  "name": "context_graph_connector",
+  "package": "context-graph-connector",
+  "version": "1.0.0",
+  "title": "مكتبة context_graph_connector — مكتبة cgc للغة APL للغة APL",
+  "description": "مكتبة cgc للغة APL. كلمات عربية للغة APL تلف حزمة cgc.",
+  "entry": "context_graph_connector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "context-graph-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "context_graph_connector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-context_graph_connector"
+}
