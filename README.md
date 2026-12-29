@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة context_graph_connector للغة APL
 
 مكتبة cgc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cgc`.
